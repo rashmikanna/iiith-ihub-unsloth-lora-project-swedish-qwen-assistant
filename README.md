@@ -1,4 +1,4 @@
-# ihub-data-unsloth-lora
+# iiith-ihub-unsloth-lora-project
 # Building a Natural Swedish AI Assistant with Qwen2.5 & LoRA
 ---
 
@@ -41,3 +41,9 @@ Fine-tuning was executed using the **Unsloth** optimization framework on a singl
 ## 3. Intended Use
 * **Primary Use:** General Swedish language instruction following, Q&A, and conversational assistance.
 * **Limitations:** As a 60-step adapter prototype, the model may occasionally hallucinate facts or output minor grammar inconsistencies when exposed to domain-specific jargon outside the scope of the training dataset.
+
+
+> ### **Quick Testing Note**  
+> You can test this model interactively in **Cell 9 (Model Testing)**.
+> * **How to run:** Execute Cell 9, type your Swedish instruction into the prompt box, and press `Enter`. The model will stream its response in real-time.
+> * **To exit:** Type `exit` or `quit` in the prompt box to end the interactive session.
