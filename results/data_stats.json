@@ -1,0 +1,8 @@
+{
+  "dataset_rows": 210045,
+  "subset_size": 20000,
+  "train_examples": 19000,
+  "val_examples": 1000,
+  "examples_seen_in_training": 2400,
+  "epochs_over_train_split": 0.126
+}

@@ -1,0 +1,74 @@
+{
+  "0": {
+    "A": "Instruct",
+    "B": "Instruct+LoRA",
+    "C": "Base+LoRA",
+    "D": "Base"
+  },
+  "1": {
+    "A": "Instruct+LoRA",
+    "B": "Base+LoRA",
+    "C": "Base",
+    "D": "Instruct"
+  },
+  "2": {
+    "A": "Base",
+    "B": "Base+LoRA",
+    "C": "Instruct+LoRA",
+    "D": "Instruct"
+  },
+  "3": {
+    "A": "Base",
+    "B": "Instruct",
+    "C": "Instruct+LoRA",
+    "D": "Base+LoRA"
+  },
+  "4": {
+    "A": "Instruct+LoRA",
+    "B": "Base",
+    "C": "Base+LoRA",
+    "D": "Instruct"
+  },
+  "5": {
+    "A": "Instruct",
+    "B": "Instruct+LoRA",
+    "C": "Base+LoRA",
+    "D": "Base"
+  },
+  "6": {
+    "A": "Base+LoRA",
+    "B": "Base",
+    "C": "Instruct+LoRA",
+    "D": "Instruct"
+  },
+  "7": {
+    "A": "Base+LoRA",
+    "B": "Instruct+LoRA",
+    "C": "Instruct",
+    "D": "Base"
+  },
+  "8": {
+    "A": "Base+LoRA",
+    "B": "Instruct+LoRA",
+    "C": "Base",
+    "D": "Instruct"
+  },
+  "9": {
+    "A": "Base+LoRA",
+    "B": "Base",
+    "C": "Instruct+LoRA",
+    "D": "Instruct"
+  },
+  "10": {
+    "A": "Base+LoRA",
+    "B": "Instruct+LoRA",
+    "C": "Instruct",
+    "D": "Base"
+  },
+  "11": {
+    "A": "Base",
+    "B": "Instruct",
+    "C": "Instruct+LoRA",
+    "D": "Base+LoRA"
+  }
+}

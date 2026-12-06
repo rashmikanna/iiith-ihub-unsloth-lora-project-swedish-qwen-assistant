@@ -1,0 +1,462 @@
+[
+  {
+    "id": 0,
+    "question": "Lisa har 12 kronor och köper en glass för 7 kronor. Hur många kronor har hon kvar?",
+    "answer": 5,
+    "outputs": {
+      "Base": "Svar: 5",
+      "Base+LoRA": "Svar: 5",
+      "Instruct": "Svar: 5",
+      "Instruct+LoRA": "Svar: 5"
+    },
+    "predicted": {
+      "Base": 5.0,
+      "Base+LoRA": 5.0,
+      "Instruct": 5.0,
+      "Instruct+LoRA": 5.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 1,
+    "question": "En klass har 28 elever och hälften är flickor. Hur många pojkar går i klassen?",
+    "answer": 14,
+    "outputs": {
+      "Base": "Svar: 14",
+      "Base+LoRA": "Svaret: 14",
+      "Instruct": "Avslutande rad: Svar: 14",
+      "Instruct+LoRA": "Svaret är:\n\n14\n\nSvar: 14"
+    },
+    "predicted": {
+      "Base": 14.0,
+      "Base+LoRA": 14.0,
+      "Instruct": 14.0,
+      "Instruct+LoRA": 14.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 2,
+    "question": "Ett tåg kör 90 kilometer i timmen. Hur många kilometer kör det på 3 timmar?",
+    "answer": 270,
+    "outputs": {
+      "Base": "Svar: 270",
+      "Base+LoRA": "Svar: 270",
+      "Instruct": "Svar: 270",
+      "Instruct+LoRA": "Svar: 270"
+    },
+    "predicted": {
+      "Base": 270.0,
+      "Base+LoRA": 270.0,
+      "Instruct": 270.0,
+      "Instruct+LoRA": 270.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 3,
+    "question": "Johan är dubbelt så gammal som sin syster. Tillsammans är de 18 år. Hur gammal är Johan?",
+    "answer": 12,
+    "outputs": {
+      "Base": "Svar: 12",
+      "Base+LoRA": "Låt oss kalla för systerens ålder x. Då är Johan 2x år gammal.\nTillsammans är de 18 år, så kan vi skriva ekvationen: x + 2x = 18\n3x = 18\nx = 6\nSå systerens ålder är 6 och Johan är 2 * 6 = 12 år gammal.\nSvaret är: 12",
+      "Instruct": "Låt oss lösa detta problem steg för steg:\n\n1) Vi vet att Johan är två gånger så gammal som sin syster.\n2) Vi vet också att tillsammans är deras ålder 18 år.\n\nVi kan använda dessa informationer för att skriva uttryck:\n- Låt systerens ålder vara x\n- Då är Johans ålder 2x (eftersom han är två gånger så gammal)\n\nNu kan vi skriva ett ekvation baserat på att tillsammans är deras ålder 18:\nx + 2x = 18\n\nSamla likamedan:\n3x = 18\n\nDel med 3:\nx = 6\n\nSister är 6 år gammal, och eftersom Johan är två gånger så gammal som syster:\nJohan = 2 * 6 = 12\n\nSvar: 12",
+      "Instruct+LoRA": "Låt x vara systerens ålder. Då är Johan 2x år.\n\nTillsammans är de 18 år:\nx + 2x = 18\n\n3x = 18\n\nx = 18 / 3\n\nx = 6\n\nSå systerens ålder är 6 år och Johan är 2 * 6 = 12 år.\n\nSvar: 12"
+    },
+    "predicted": {
+      "Base": 12.0,
+      "Base+LoRA": 12.0,
+      "Instruct": 12.0,
+      "Instruct+LoRA": 12.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 4,
+    "question": "En bok kostar 120 kronor och sätts ned med 25 procent. Hur många kronor kostar den nu?",
+    "answer": 90,
+    "outputs": {
+      "Base": "Svar: 90",
+      "Base+LoRA": "Svaret är: 90",
+      "Instruct": "En bok som kostar 120 kronor och sätts ned med 25 procent kostar nu 90 kronor.\n\nSvar: 90",
+      "Instruct+LoRA": "Svaret är: 90\n\nFör att hitta nytt priset när boken sätts ned med 25 procent, kan vi använda följande beräkning:\n\nNy pris = Original pris - (Original pris * Procent avminska)\n\nI det här fallet är originalpriset 120 kronor och procenten är 25%.\n\nNy pris = 120 - (120 * 0,25)\n= 120 - 30\n= 90\n\nSå, boken kostar nu 90 kronor.\n\nSvar: 90"
+    },
+    "predicted": {
+      "Base": 90.0,
+      "Base+LoRA": 90.0,
+      "Instruct": 90.0,
+      "Instruct+LoRA": 90.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 5,
+    "question": "I en sal finns 4 rader med 7 stolar i varje. 5 stolar är upptagna. Hur många stolar är lediga?",
+    "answer": 23,
+    "outputs": {
+      "Base": "Svar: 23",
+      "Base+LoRA": "Svaret är: 23",
+      "Instruct": "Vi kan beräkna antalet lediga stolar genom att följa dessa steg:\n\n1. Beräkna totalt antal stolar: \n   Varje rad har 7 stolar och det finns 4 rader.\n   Totalt antal stolar = 4 rader × 7 stolar/rad = 28 stolar\n\n2. Subtrahera antalet upptagna stolar från totala antalet:\n   Antal lediga stolar = Totalt antal stolar - Antalet upptagna stolar\n   Antal lediga stolar = 28 - 5 = 23\n\nSvar: 23",
+      "Instruct+LoRA": "För att hitta antalet lediga stolar behöver vi först beräkna totalt antal stolar i salen.\n\nSalen har 4 rader med 7 stolar per rad, så totalt antal stolar är:\n4 rader * 7 stolar/rad = 28 stolar\n\nNu kan vi subtrahera antalet upptagna stolar från totalt antal stolar för att få antalet lediga stolar:\n28 stolar - 5 upptagna stolar = 23 lediga stolar\n\nSvar: 23"
+    },
+    "predicted": {
+      "Base": 23.0,
+      "Base+LoRA": 23.0,
+      "Instruct": 23.0,
+      "Instruct+LoRA": 23.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 6,
+    "question": "Maja sparar 50 kronor i veckan. Hur många veckor tar det att spara 600 kronor?",
+    "answer": 12,
+    "outputs": {
+      "Base": "Svar: 12",
+      "Base+LoRA": "Svaret är: 12",
+      "Instruct": "Svar: 12",
+      "Instruct+LoRA": "För att hitta antalet veckor som Maja behöver för att spara 600 kronor kan vi dividera den totala summan (600 kronor) med beloppet per vecka (50 kronor).\n\nAntal veckor = Totalt belopp / Belopp per vecka\n\n= 600 / 50\n\n= 12\n\nSvar: 12"
+    },
+    "predicted": {
+      "Base": 12.0,
+      "Base+LoRA": 12.0,
+      "Instruct": 12.0,
+      "Instruct+LoRA": 12.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 7,
+    "question": "En rektangel är 8 meter lång och 5 meter bred. Hur många meter är dess omkrets?",
+    "answer": 26,
+    "outputs": {
+      "Base": "Svar: 26",
+      "Base+LoRA": "Svaret är: 26",
+      "Instruct": "Svar: 26",
+      "Instruct+LoRA": "Svaret är: 26\n\nFör att hitta omkretsen av en rektangel använder vi formeln:\n\nOmkrets = 2 * (längd + bredd)\n\nI det här fallet är längden 8 meter och bredden 5 meter.\n\nOmkrets = 2 * (8 + 5)\n= 2 * 13\n= 26\n\nSå omkretsen är 26 meter."
+    },
+    "predicted": {
+      "Base": 26.0,
+      "Base+LoRA": 26.0,
+      "Instruct": 26.0,
+      "Instruct+LoRA": 26.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 8,
+    "question": "En film börjar 18:30 och är 135 minuter lång. Hur många minuter efter klockan 20:00 slutar den?",
+    "answer": 45,
+    "outputs": {
+      "Base": "Svar: 45\nKlockan 20:00 är 180 minuter efter 18:30, eftersom det är 90 minuter till 19:00 och sedan 90 minuter till 20:00. Filmens totala längd är 135 minuter, så den kommer att avslutas 135 - 90 = 45 minuter efter 19:00, vilket är samma som 20:45.",
+      "Base+LoRA": "Svaret är: 45",
+      "Instruct": "För att beräkna när filmen slutar, ska vi först räkna ut hur många minuter det går från filmens starttid till dess slut.\n\nFilmens starttid är 18:30 och den är 135 minuter lång. Vi adderar dessa två tider ihop:\n\n18:30 + 135 minuter\n\nVi kan dela detta på två steg:\n1) Först räknar vi ut hur många timmar 135 minuter motsvarar.\n2) Sedan lägger vi till restminuterna.\n\n135 minuter är lika med 2 timmar och 15 minuter (eftersom 60 minuter = 1 timme).\n\nSå vi räknar:\n- Från 18:30 till 20:30 är det exakt 2 timmar.\n- Efter 20:30 läggs de översta 15 minuterna till.\n\nAlltså blir slutet på filmen vid klockan 20:45.\n\nSvar: 45",
+      "Instruct+LoRA": "För att hitta när filmen slutar, behöver vi först konvertera tiden från 18:30 till antal minuter sedan morgonens början (00:00). \n\n18 timmar är lika med 18 * 60 = 1080 minuter.\nLägger vi till de 30 minuter som redan gått, får vi 1080 + 30 = 1110 minuter.\n\nFilmens varaktighet är 135 minuter, så om vi lägger till detta till 1110, får vi:\n\n1110 + 135 = 1245 minuter\n\nNu behöver vi konvertera 1245 minuter till timmar och minuter. \n1245 minuter är lika med 20 timmar och 45 minuter (eftersom 1200 minuter är 20 timmar).\n\nSå, filmen börjar vid 18:30 och är 135 minuter lång, vilket innebär att den slutar vid 20:45.\n\nSvar: 20:45"
+    },
+    "predicted": {
+      "Base": 45.0,
+      "Base+LoRA": 45.0,
+      "Instruct": 45.0,
+      "Instruct+LoRA": 20.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": false
+    }
+  },
+  {
+    "id": 9,
+    "question": "Tre kompisar delar lika på en nota på 360 kronor. Hur många kronor betalar var och en?",
+    "answer": 120,
+    "outputs": {
+      "Base": "Svar: 120",
+      "Base+LoRA": "Svaret är: 120",
+      "Instruct": "Svar: 120",
+      "Instruct+LoRA": "För att hitta hur mycket var och en betalar, kan vi dela den totala summan (360 kronor) med antalet personer (3).\n\nSå, 360 / 3 = 120\n\nAlltså betalar var och en 120 kronor.\n\nSvar: 120"
+    },
+    "predicted": {
+      "Base": 120.0,
+      "Base+LoRA": 120.0,
+      "Instruct": 120.0,
+      "Instruct+LoRA": 120.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 10,
+    "question": "En bonde har höns och kor, totalt 10 djur med sammanlagt 28 ben. Hur många kor har bonden?",
+    "answer": 4,
+    "outputs": {
+      "Base": "Svar: 6",
+      "Base+LoRA": "Låt x vara antalet kor och y vara antalet höns.\nVi vet att x + y = 10 (totalt antal djur) och 4x + 2y = 28 (totalt antal ben).\nFör att lösa detta system av ekvationer kan vi multiplicera den första ekvationen med 2 och subtrahera den från den andra ekvationen:\n(4x + 2y) - 2(x + y) = 28 - 2*10\n4x + 2y - 2x - 2y = 28 - 20\n2x = 8\nx = 4\nSå, bonden har 4 kor.\nSvar: 4",
+      "Instruct": "Låt oss lösa detta steg för steg:\n\n1. Vi vet att hörn har 4 ben och kor har 4 ben också.\n2. Vi vet att totalt finns det 28 ben.\n3. Vi vet att totalt finns det 10 djur.\n\nVi kan skriva uttryck för totala benen:\n- Hörn = x (antal hörn)\n- Kor = y (antal kor)\n\nTotala benen blir då: 4x + 4y = 28\n\nOch vi vet att totala djuren är 10:\nx + y = 10\n\nVi kan lösa denna ekvationssystemet. Först kan vi se att om vi dividerar båda sidor av första ekvationen med 4, får vi:\nx + y = 7\n\nNu har vi två likheter:\nx + y = 7\nx + y = 10\n\nDetta tyder på att vi måste justera våra värden så de passerar. Eftersom x + y = 10, och vi vill ha summan till 7 när vi multiplicerar med antal ben per djur, måste vi ta bort 3 djur från totalt 10. Dessa 3 måste vara hörn eftersom hörn har fler ben än kor.\n\nSå vi har:\n7 hörn och 3 kor\n\nAntal kor är alltså 3.\n\nSvar: 3",
+      "Instruct+LoRA": "Låt x vara antalet kor och y vara antalet höns.\n\nVi vet att:\nx + y = 10 (totalt antal djur)\n4x + 2y = 28 (totalt antal ben)\n\nFörst kan vi lösa för y i den första ekvationen:\ny = 10 - x\n\nSedan ersätter vi y i den andra ekvationen:\n4x + 2(10 - x) = 28\n4x + 20 - 2x = 28\n2x = 8\nx = 4\n\nSå, bonden har 4 kor.\nSvar: 4"
+    },
+    "predicted": {
+      "Base": 6.0,
+      "Base+LoRA": 4.0,
+      "Instruct": 3.0,
+      "Instruct+LoRA": 4.0
+    },
+    "correct": {
+      "Base": false,
+      "Base+LoRA": true,
+      "Instruct": false,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 11,
+    "question": "Ett paket innehåller 6 ägg. Hur många paket behövs minst för att få 50 ägg?",
+    "answer": 9,
+    "outputs": {
+      "Base": "Svar: 9",
+      "Base+LoRA": "Svar: 9",
+      "Instruct": "Svar: 9",
+      "Instruct+LoRA": "För att hitta det minsta antalet paket som behövs för att få 50 ägg kan vi dividera 50 med 6 (eftersom varje paket innehåller 6 ägg).\n\n50 / 6 = 8,33\n\nEftersom vi inte kan ha ett bråkdel av ett paket, behöver vi runda upp till närmaste heltal.\n\nSvaret är alltså 9.\n\nSvar: 9"
+    },
+    "predicted": {
+      "Base": 9.0,
+      "Base+LoRA": 9.0,
+      "Instruct": 9.0,
+      "Instruct+LoRA": 9.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 12,
+    "question": "Sara läser 15 sidor per dag i en bok på 210 sidor. Hur många dagar tar det att läsa ut boken?",
+    "answer": 14,
+    "outputs": {
+      "Base": "Svar: 14",
+      "Base+LoRA": "För att hitta antalet dagar det tar Sara att läsa ut boken, kan vi dela totalt antal sidor (210) med den antal sidor hon läser per dag (15).\n\nAntal dagar = Totalt antal sidor / Antal sidor per dag\n= 210 / 15\n= 14\n\nSå, det tar Sara 14 dagar att läsa ut boken.\n\nSvar: 14",
+      "Instruct": "Vi kan beräkna detta genom att dela totala sidorna i boken med antalet sidor Sara läser per dag.\n\nTotala sidor i boken: 210 sidor\nSidor Sara läser per dag: 15 sidor\n\nAntal dagar = Totala sidor i boken / Sidor Sara läser per dag\nAntal dagar = 210 / 15\nAntal dagar = 14\n\nSvara till frågan är alltså:\n\nSvar: 14",
+      "Instruct+LoRA": "För att hitta antalet dagar det tar Sara att läsa ut boken kan vi dela totaltals sidor (210) med antalet sidor hon läser per dag (15).\n\n210 / 15 = 14\n\nSvar: 14"
+    },
+    "predicted": {
+      "Base": 14.0,
+      "Base+LoRA": 14.0,
+      "Instruct": 14.0,
+      "Instruct+LoRA": 14.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 13,
+    "question": "Det var -4 grader på morgonen och temperaturen steg med 9 grader. Hur många grader blev det?",
+    "answer": 5,
+    "outputs": {
+      "Base": "Svar: 5",
+      "Base+LoRA": "Svaret är: 5",
+      "Instruct": "Svar: 5",
+      "Instruct+LoRA": "-4 + 9 = 5\n\nSvar: 5"
+    },
+    "predicted": {
+      "Base": 5.0,
+      "Base+LoRA": 5.0,
+      "Instruct": 5.0,
+      "Instruct+LoRA": 5.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 14,
+    "question": "En cykel kostar 2400 kronor. Erik betalar 400 kronor direkt och resten i 5 lika stora delar. Hur många kronor är varje del?",
+    "answer": 400,
+    "outputs": {
+      "Base": "Svar: 380",
+      "Base+LoRA": "Svaret är: 368",
+      "Instruct": "Erik har kvar att betala 2400 - 400 = 2000 kronor efter den första betalningen.\n\nSedan delas 2000 kronor lika upp i 5 delar, vilket ger 2000 / 5 = 400 kronor per del.\n\nSvar: 400",
+      "Instruct+LoRA": "Erik har förbli att betala 2400 - 400 = 2000 kronor.\nVarje del är alltså 2000 / 5 = 400 kronor.\n\nSvar: 400"
+    },
+    "predicted": {
+      "Base": 380.0,
+      "Base+LoRA": 368.0,
+      "Instruct": 400.0,
+      "Instruct+LoRA": 400.0
+    },
+    "correct": {
+      "Base": false,
+      "Base+LoRA": false,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 15,
+    "question": "Vilket tal är 3 mer än det dubbla av 17?",
+    "answer": 37,
+    "outputs": {
+      "Base": "Svar: 37",
+      "Base+LoRA": "Svaret är 36.",
+      "Instruct": "Svar: 37",
+      "Instruct+LoRA": "Svaret är 35.\n\nSvar: 35"
+    },
+    "predicted": {
+      "Base": 37.0,
+      "Base+LoRA": 36.0,
+      "Instruct": 37.0,
+      "Instruct+LoRA": 35.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": false,
+      "Instruct": true,
+      "Instruct+LoRA": false
+    }
+  },
+  {
+    "id": 16,
+    "question": "Ett bageri säljer 3 bullar för 25 kronor. Hur många kronor kostar 12 bullar?",
+    "answer": 100,
+    "outputs": {
+      "Base": "Svar: 75",
+      "Base+LoRA": "Svaret är 75 kronor.",
+      "Instruct": "Eftersom ett bageri säljer 3 bullar för 25 kronor, kan vi beräkna priset för 12 bullar genom att multiplicera antalet grupper av 3 bullar i 12 bullar med pris per grupp.\n\n12 bullar är lika med 4 grupper av 3 bullar (12 / 3 = 4). Varje gruppen kostar 25 kronor, så totalpriset blir:\n\n4 × 25 kronor = 100 kronor\n\nSvar: 100",
+      "Instruct+LoRA": "För att hitta priset för 12 bullar kan vi börja med att bestämma pris per bull.\n\nPris för 3 bullar = 25 kronor\n\nPris per bull = 25 kronor / 3 = 8,33 kronor (omrundad till två decimaler)\n\nNu kan vi multiplicera pris per bull med antalet bullar som vi vill köpa:\n\nPris för 12 bullar = 8,33 kronor/bull * 12 bullar = 99,96 kronor\n\nSvaret är alltså 100 kronor, eftersom man inte vanligtvis runder upp till närmaste krona i praktiken.\n\nSvar: 100"
+    },
+    "predicted": {
+      "Base": 75.0,
+      "Base+LoRA": 75.0,
+      "Instruct": 100.0,
+      "Instruct+LoRA": 100.0
+    },
+    "correct": {
+      "Base": false,
+      "Base+LoRA": false,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 17,
+    "question": "Ett glas rymmer 2,5 deciliter. Hur många glas kan fyllas från en kanna med 1,5 liter?",
+    "answer": 6,
+    "outputs": {
+      "Base": "Svar: 600",
+      "Base+LoRA": "För att lösa detta problem behöver vi först konvertera den totala mängden i kanneden till samma enhet som volymen i ett glas. Eftersom det finns 10 deciliter (dl) i ett liter (l), kan vi multiplicera 1,5 l med 10 för att få antalet dl i kanneden:\n\n1,5 l * 10 = 15 dl\n\nNu har vi 15 dl i kanneden och varje glas kan fyllas med 2,5 dl. För att hitta hur många glas som kan fyllas, dividerar vi totalmängden i kanneden med volymen i ett glas:\n\n15 dl / 2,5 dl/glas = 6 glas\n\nSå, du kan fylla 6 glas från en kanna med 1,5 liter.",
+      "Instruct": "Svar: 6",
+      "Instruct+LoRA": "För att hitta hur många glas som kan fyllas från en kanna med 1,5 liter, behöver vi först omvandla den volymen till samma enhet som glasens volym.\n\nEn liter är lika med 10 decilitrar (dl), så 1,5 liter är lika med:\n\n1,5 liter * 10 dl/liter = 15 dl\n\nNu har vi båda volmen i samma enhet, deciliter. Eftersom ett glas rymmer 2,5 dl, kan vi dela totalvolymen (15 dl) med glasens volym (2,5 dl):\n\n15 dl / 2,5 dl/glas = 6 glas\n\nSvar: 6"
+    },
+    "predicted": {
+      "Base": 600.0,
+      "Base+LoRA": 1.5,
+      "Instruct": 6.0,
+      "Instruct+LoRA": 6.0
+    },
+    "correct": {
+      "Base": false,
+      "Base+LoRA": false,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 18,
+    "question": "Oskar föddes 2009. Hur många år fyller han under 2027?",
+    "answer": 18,
+    "outputs": {
+      "Base": "Svar: 18",
+      "Base+LoRA": "Svar: 18",
+      "Instruct": "Svar: 18",
+      "Instruct+LoRA": "Svar: 18"
+    },
+    "predicted": {
+      "Base": 18.0,
+      "Base+LoRA": 18.0,
+      "Instruct": 18.0,
+      "Instruct+LoRA": 18.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  },
+  {
+    "id": 19,
+    "question": "Om 5 maskiner gör 5 prylar på 5 minuter, hur många minuter tar det för 100 maskiner att göra 100 prylar?",
+    "answer": 5,
+    "outputs": {
+      "Base": "Svar: 5",
+      "Base+LoRA": "Svar: 5",
+      "Instruct": "Om 5 maskiner gör 5 prylar på 5 minuter, innebär detta att varje maskin kan göra 1 pryl i 5 minuter. Detta indikerar en direkt proportion mellan antalet maskiner och antalet prylar som produceras inom samma tid.\n\nSå om du har 100 maskiner, kommer de lika snabbt producera 100 prylar eftersom varje maskin fortfarande kan göra 1 pryl i 5 minuter.\n\nSvar: 5",
+      "Instruct+LoRA": "Om 5 maskiner gör 5 prylar på 5 minuter, innebär det att varje maskin kan göra 1 pryl på 5 minuter. \n\nSå om vi har 100 maskiner, kan de alla samtidigt göra 100 prylar på 5 minuter.\n\nSvar: 5"
+    },
+    "predicted": {
+      "Base": 5.0,
+      "Base+LoRA": 5.0,
+      "Instruct": 5.0,
+      "Instruct+LoRA": 5.0
+    },
+    "correct": {
+      "Base": true,
+      "Base+LoRA": true,
+      "Instruct": true,
+      "Instruct+LoRA": true
+    }
+  }
+]

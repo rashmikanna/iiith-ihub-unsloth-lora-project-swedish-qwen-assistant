@@ -1,0 +1,34 @@
+{
+  "Base+LoRA": {
+    "before_val_loss": 0.8779,
+    "after_val_loss": 0.7267,
+    "val_losses": {
+      "0": 0.8779,
+      "100": 0.7655,
+      "200": 0.7393,
+      "300": 0.7267
+    },
+    "reduction_pct": 17.2,
+    "runtime_min": null,
+    "peak_vram_gb": 8.77,
+    "trainable_params": 40370176,
+    "trainable_pct": 0.53,
+    "gpu": "Tesla T4"
+  },
+  "Instruct+LoRA": {
+    "before_val_loss": 0.9704,
+    "after_val_loss": 0.7299,
+    "val_losses": {
+      "0": 0.9704,
+      "100": 0.7696,
+      "200": 0.7428,
+      "300": 0.7299
+    },
+    "reduction_pct": 24.8,
+    "runtime_min": null,
+    "peak_vram_gb": 10.42,
+    "trainable_params": 40370176,
+    "trainable_pct": 0.53,
+    "gpu": "Tesla T4"
+  }
+}

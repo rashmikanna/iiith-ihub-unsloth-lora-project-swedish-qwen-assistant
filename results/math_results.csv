@@ -1,0 +1,21 @@
+question,answer,Base,Base+LoRA,Instruct,Instruct+LoRA
+Lisa har 12 kronor och köper en glass för 7 kronor. Hur många kronor har hon kvar?,5,✓ 5.0,✓ 5.0,✓ 5.0,✓ 5.0
+En klass har 28 elever och hälften är flickor. Hur många pojkar går i klassen?,14,✓ 14.0,✓ 14.0,✓ 14.0,✓ 14.0
+Ett tåg kör 90 kilometer i timmen. Hur många kilometer kör det på 3 timmar?,270,✓ 270.0,✓ 270.0,✓ 270.0,✓ 270.0
+Johan är dubbelt så gammal som sin syster. Tillsammans är de 18 år. Hur gammal är Johan?,12,✓ 12.0,✓ 12.0,✓ 12.0,✓ 12.0
+En bok kostar 120 kronor och sätts ned med 25 procent. Hur många kronor kostar den nu?,90,✓ 90.0,✓ 90.0,✓ 90.0,✓ 90.0
+I en sal finns 4 rader med 7 stolar i varje. 5 stolar är upptagna. Hur många stolar är lediga?,23,✓ 23.0,✓ 23.0,✓ 23.0,✓ 23.0
+Maja sparar 50 kronor i veckan. Hur många veckor tar det att spara 600 kronor?,12,✓ 12.0,✓ 12.0,✓ 12.0,✓ 12.0
+En rektangel är 8 meter lång och 5 meter bred. Hur många meter är dess omkrets?,26,✓ 26.0,✓ 26.0,✓ 26.0,✓ 26.0
+En film börjar 18:30 och är 135 minuter lång. Hur många minuter efter klockan 20:00 slutar den?,45,✓ 45.0,✓ 45.0,✓ 45.0,✗ 20.0
+Tre kompisar delar lika på en nota på 360 kronor. Hur många kronor betalar var och en?,120,✓ 120.0,✓ 120.0,✓ 120.0,✓ 120.0
+"En bonde har höns och kor, totalt 10 djur med sammanlagt 28 ben. Hur många kor har bonden?",4,✗ 6.0,✓ 4.0,✗ 3.0,✓ 4.0
+Ett paket innehåller 6 ägg. Hur många paket behövs minst för att få 50 ägg?,9,✓ 9.0,✓ 9.0,✓ 9.0,✓ 9.0
+Sara läser 15 sidor per dag i en bok på 210 sidor. Hur många dagar tar det att läsa ut boken?,14,✓ 14.0,✓ 14.0,✓ 14.0,✓ 14.0
+Det var -4 grader på morgonen och temperaturen steg med 9 grader. Hur många grader blev det?,5,✓ 5.0,✓ 5.0,✓ 5.0,✓ 5.0
+En cykel kostar 2400 kronor. Erik betalar 400 kronor direkt och resten i 5 lika stora delar. Hur många kronor är varje del?,400,✗ 380.0,✗ 368.0,✓ 400.0,✓ 400.0
+Vilket tal är 3 mer än det dubbla av 17?,37,✓ 37.0,✗ 36.0,✓ 37.0,✗ 35.0
+Ett bageri säljer 3 bullar för 25 kronor. Hur många kronor kostar 12 bullar?,100,✗ 75.0,✗ 75.0,✓ 100.0,✓ 100.0
+"Ett glas rymmer 2,5 deciliter. Hur många glas kan fyllas från en kanna med 1,5 liter?",6,✗ 600.0,✗ 1.5,✓ 6.0,✓ 6.0
+Oskar föddes 2009. Hur många år fyller han under 2027?,18,✓ 18.0,✓ 18.0,✓ 18.0,✓ 18.0
+"Om 5 maskiner gör 5 prylar på 5 minuter, hur många minuter tar det för 100 maskiner att göra 100 prylar?",5,✓ 5.0,✓ 5.0,✓ 5.0,✓ 5.0

@@ -1,0 +1,72 @@
+{
+  "n_judges": 2,
+  "n_prompts": 12,
+  "judge_names": [
+    "Claude",
+    "ChatGPT"
+  ],
+  "by_dimension": {
+    "Base": {
+      "fluency": 2.75,
+      "grammar": 2.92,
+      "idiomaticity": 2.62,
+      "helpfulness": 2.62,
+      "overall": 2.73
+    },
+    "Base+LoRA": {
+      "fluency": 2.42,
+      "grammar": 2.58,
+      "idiomaticity": 2.33,
+      "helpfulness": 2.25,
+      "overall": 2.4
+    },
+    "Instruct": {
+      "fluency": 2.33,
+      "grammar": 2.38,
+      "idiomaticity": 2.29,
+      "helpfulness": 3.04,
+      "overall": 2.51
+    },
+    "Instruct+LoRA": {
+      "fluency": 2.75,
+      "grammar": 2.79,
+      "idiomaticity": 2.58,
+      "helpfulness": 2.79,
+      "overall": 2.73
+    }
+  },
+  "by_task": {
+    "Colloquial": {
+      "Base": 3.04,
+      "Base+LoRA": 2.25,
+      "Instruct": 2.33,
+      "Instruct+LoRA": 2.88
+    },
+    "Creative": {
+      "Base": 2.96,
+      "Base+LoRA": 2.71,
+      "Instruct": 2.58,
+      "Instruct+LoRA": 2.5
+    },
+    "Instruction": {
+      "Base": 2.0,
+      "Base+LoRA": 2.08,
+      "Instruct": 1.83,
+      "Instruct+LoRA": 2.25
+    },
+    "Reasoning": {
+      "Base": 2.92,
+      "Base+LoRA": 2.54,
+      "Instruct": 3.29,
+      "Instruct+LoRA": 3.29
+    }
+  },
+  "wins": {
+    "Base": 4.92,
+    "Base+LoRA": 1.08,
+    "Instruct": 2.92,
+    "Instruct+LoRA": 3.08
+  },
+  "judge_winner_agreement": 0.58,
+  "judge_score_correlation": 0.81
+}

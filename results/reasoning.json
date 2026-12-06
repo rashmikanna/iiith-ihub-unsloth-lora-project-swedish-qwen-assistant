@@ -1,0 +1,15 @@
+{
+  "n_problems": 20,
+  "correct": {
+    "Base": 16,
+    "Base+LoRA": 16,
+    "Instruct": 19,
+    "Instruct+LoRA": 18
+  },
+  "accuracy": {
+    "Base": 0.8,
+    "Base+LoRA": 0.8,
+    "Instruct": 0.95,
+    "Instruct+LoRA": 0.9
+  }
+}

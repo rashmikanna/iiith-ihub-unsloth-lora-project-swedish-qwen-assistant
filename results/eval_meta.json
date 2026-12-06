@@ -1,0 +1,49 @@
+{
+  "prompts": [
+    "Förklara skillnaden mellan väder och klimat för en tioåring.",
+    "Ge mig tre tips för att sova bättre på natten.",
+    "Sammanfatta i tre meningar vad allemansrätten innebär.",
+    "Vad tycker du är det bästa sättet att fika på en vanlig vardag?",
+    "Kan du hjälpa mig att skriva ett kort, vänligt mejl till min chef där jag ber om en ledig dag?",
+    "Min kompis har flyttat till Umeå och jag saknar henne. Har du några tips på hur vi kan hålla kontakten?",
+    "Skriv en kort, stämningsfull beskrivning av en vinterkväll i en svensk skog.",
+    "Hitta på en kort gåta på svenska, med svar.",
+    "Skriv en kort dikt på fyra rader om midsommar.",
+    "Om ett tåg lämnar Stockholm klockan 09:00 och en bil lämnar Göteborg klockan 10:00, vem hinner troligen fram till Malmö först? Resonera kring svaret.",
+    "Varför blir det ljusare i Sverige på sommaren än i länder närmare ekvatorn?",
+    "Anna har tre äpplen fler än Erik. Tillsammans har de elva äpplen. Hur många äpplen har Erik? Visa hur du räknar."
+  ],
+  "math": [
+    "Lisa har 12 kronor och köper en glass för 7 kronor. Hur många kronor har hon kvar?",
+    "En klass har 28 elever och hälften är flickor. Hur många pojkar går i klassen?",
+    "Ett tåg kör 90 kilometer i timmen. Hur många kilometer kör det på 3 timmar?",
+    "Johan är dubbelt så gammal som sin syster. Tillsammans är de 18 år. Hur gammal är Johan?",
+    "En bok kostar 120 kronor och sätts ned med 25 procent. Hur många kronor kostar den nu?",
+    "I en sal finns 4 rader med 7 stolar i varje. 5 stolar är upptagna. Hur många stolar är lediga?",
+    "Maja sparar 50 kronor i veckan. Hur många veckor tar det att spara 600 kronor?",
+    "En rektangel är 8 meter lång och 5 meter bred. Hur många meter är dess omkrets?",
+    "En film börjar 18:30 och är 135 minuter lång. Hur många minuter efter klockan 20:00 slutar den?",
+    "Tre kompisar delar lika på en nota på 360 kronor. Hur många kronor betalar var och en?",
+    "En bonde har höns och kor, totalt 10 djur med sammanlagt 28 ben. Hur många kor har bonden?",
+    "Ett paket innehåller 6 ägg. Hur många paket behövs minst för att få 50 ägg?",
+    "Sara läser 15 sidor per dag i en bok på 210 sidor. Hur många dagar tar det att läsa ut boken?",
+    "Det var -4 grader på morgonen och temperaturen steg med 9 grader. Hur många grader blev det?",
+    "En cykel kostar 2400 kronor. Erik betalar 400 kronor direkt och resten i 5 lika stora delar. Hur många kronor är varje del?",
+    "Vilket tal är 3 mer än det dubbla av 17?",
+    "Ett bageri säljer 3 bullar för 25 kronor. Hur många kronor kostar 12 bullar?",
+    "Ett glas rymmer 2,5 deciliter. Hur många glas kan fyllas från en kanna med 1,5 liter?",
+    "Oskar föddes 2009. Hur många år fyller han under 2027?",
+    "Om 5 maskiner gör 5 prylar på 5 minuter, hur många minuter tar det för 100 maskiner att göra 100 prylar?"
+  ],
+  "systems": [
+    "Base",
+    "Base+LoRA",
+    "Instruct",
+    "Instruct+LoRA"
+  ],
+  "max_new_tokens": 512,
+  "decoding": {
+    "do_sample": false,
+    "repetition_penalty": 1.1
+  }
+}
